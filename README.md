@@ -17,3 +17,5 @@
 
 # -> Click link below for week1 & week3
 https://github.com/sonu633/HarvestIQ
+# -> Click link below for Dashboard
+http://localhost:8507/
